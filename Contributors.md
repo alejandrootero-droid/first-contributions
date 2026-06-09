@@ -1126,3 +1126,4 @@
 - [Weihang Lv](https://github.com/starsstreaming)
 - [Dishita Mundra](https://github.com/Dishita-Mundra)
 - [Ewerson Benigno](https://github.com/ewbenigno)
+- Alejandro Otero (https://github.com/alejandrootero-droid)
